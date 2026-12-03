@@ -1,0 +1,6 @@
+{
+  "name": "Stockout Risk Predictor",
+  "description": "Interactive inventory management and Random Forest stockout risk prediction dashboard with Plotly analytics, restocking recommendations, and Streamlit Cloud deployment files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
